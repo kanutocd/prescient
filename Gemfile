@@ -9,7 +9,7 @@ group :development, :test do
   gem "minitest", "~> 6.1"
   gem "minitest-mock", "~> 5.27"
   gem "mocha", "~> 3.1"
-  gem "webmock", "~> 3.26"
+  gem "webmock", "~> 4.0"
   gem "vcr", "~> 6.4"
   gem "rubocop", "~> 1.89"
   gem "rubocop-minitest", "~> 0.41.0"
